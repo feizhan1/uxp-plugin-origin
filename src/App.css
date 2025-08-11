@@ -1,0 +1,197 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  --theme-color: #ec6608;
+  --theme-rgb: 236, 102, 8;
+}
+
+/* 全局使用box-sizing: border-box; */
+* {
+  box-sizing: border-box;
+}
+
+/* 还原button的样式 */
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+button:hover {
+  color: var(--theme-color);
+  border-color: var(--theme-color) !important;
+}
+
+button:focus, button:focus-visible {
+  outline: none !important;
+}
+
+
+
+.action-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.action-btn + .action-btn {
+  margin-left: 12px;
+}
+
+.action-btn.primary {
+  background-color: #ec6608;
+  color: white;
+}
+
+.action-btn.primary:hover {
+  background-color: #d55a07;
+}
+
+.action-btn.secondary {
+  background-color: #f5f5f5;
+  color: #333;
+  border: 1px solid #ddd;
+}
+
+.action-btn.secondary:hover {
+  background-color: #e8e8e8;
+}
+
+
+/* Logo 样式 */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/* Logo 旋转动画 */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* 导航链接样式 */
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.nav-link {
+  padding: 0.8em 1.5em;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+}
+
+.nav-link.active {
+  background: linear-gradient(45deg, #646cff, #61dafb);
+  color: white;
+  border-color: transparent;
+}
+
+/* 卡片样式 */
+.card {
+  padding: 2em;
+  margin: 1em 0;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* 按钮样式 */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  color: white;
+  cursor: pointer;
+  transition: border-color 0.25s, background-color 0.25s;
+}
+
+button:hover {
+  border-color: #646cff;
+  background-color: #2a2a2a;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* 标题样式 */
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  margin-bottom: 1em;
+  background: linear-gradient(45deg, #646cff, #61dafb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+h2 {
+  color: #646cff;
+  margin-bottom: 0.5em;
+}
+
+/* 时间显示样式 */
+.card p {
+  margin: 0.5em 0;
+  font-size: 1.1em;
+}
+
+/* 热更新提示样式 */
+.card strong {
+  color: #ff6b6b;
+}
+
+/* 文档链接样式 */
+.read-the-docs {
+  color: #888;
+  margin-top: 2em;
+}
